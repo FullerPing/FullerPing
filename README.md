@@ -1,6 +1,6 @@
 # Hi, I'm FullerPing
 
-I build tools for people who make games, and I make Roblox games too.
+I build tools for people who make games, and I used to make Roblox games.
 
 ## Asset Library
 
